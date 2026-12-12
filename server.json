@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aranshayan/mcp-web-reader",
+  "title": "Web Reader",
+  "description": "Fetch web pages as clean Markdown, with SSRF protection and robots.txt support.",
+  "repository": {
+    "url": "https://github.com/aranshayan/mcp-web-reader",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@aranshayan/mcp-web-reader",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
