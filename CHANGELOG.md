@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
 
 - A redirected `robots.txt` is now followed and obeyed.
 - Pages in encodings other than UTF-8 are decoded using their declared charset.
