@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- A redirected `robots.txt` is now followed and obeyed.
+- Pages in encodings other than UTF-8 are decoded using their declared charset.
+
 ## 0.1.1
 
 - Published from GitHub Actions with npm trusted publishing, so the package now carries a provenance statement linking it to this repository and commit. No code changes.
